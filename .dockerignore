@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+.gitignore
+*.md
+.angular
+.vscode
+coverage
+.editorconfig
+karma.conf.js
